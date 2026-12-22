@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRONOPIO X | Canal oficial</title>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main class="inicio" id="v1">
+  <nav class="barra-nav">
+    <a href="#canal">El canal</a>
+    <a href="#video">Video</a>
+    <a href="#payback3">Payback 3</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+
+  <img class="banner" src="logo.jpg" alt="Logo de CRONOPIO X">
+
+  <section class="centro" id="canal">
+    <h1>Bienvenido a <span class="marca">CRONOPIO X</span></h1>
+    <p>Mi canal de YouTube sobre videojuegos. Pasa, mira los videos y únete a la comunidad.</p>
+    <a class="btn rojo" href="https://www.youtube.com/@CronopioX?sub_confirmation=1" target="_blank" rel="noopener">▶ Suscribirme al canal</a>
+  </section>
+
+  <h2>🎮 Qué encontrarás aquí</h2>
+  <div class="tarjetas">
+    <div class="tarjeta"><h2>Videos</h2><p>Contenido de videojuegos en el canal.</p></div>
+    <div class="tarjeta"><h2>Payback 3</h2><p>Misiones y un pack del canal protegido con clave.</p></div>
+    <div class="tarjeta"><h2>Comunidad</h2><p>Comenta y propón el próximo video.</p></div>
+  </div>
+
+  <section id="video">
+    <h2>📺 Video destacado</h2>
+    <iframe class="video" src="https://www.youtube-nocookie.com/embed/D5Hf07FWvzk" title="Video destacado de CRONOPIO X" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    <a class="btn" href="https://youtu.be/D5Hf07FWvzk" target="_blank" rel="noopener">Ver en YouTube</a>
+  </section>
+
+  <section id="galeria"><h2>🎞 Mis videos</h2></section>
+
+  <a class="btn final" href="#payback3">🏆 Ir a la zona Payback 3</a>
+
+  <section id="preguntas">
+    <h2>❓ Preguntas frecuentes</h2>
+    <details><summary>¿Qué descargo en la zona Payback 3?</summary><p>Un ZIP con una guía del canal y un fondo de CRONOPIO X. No es un mod ni incluye trucos.</p></details>
+    <details><summary>¿Cómo se desbloquea el botón?</summary><p>Completa las dos misiones y escribe la clave.</p></details>
+  </section>
+
+  <button class="btn" id="compartir" type="button">🔗 Compartir esta página</button>
+  <footer>© <span id="anio"></span> CRONOPIO X</footer>
+</main>
+<main class="zona" id="v2" hidden>
+  <a class="btn" href="#inicio">⬅ Volver al inicio</a>
+  <img class="banner" src="logo.jpg" alt="CRONOPIO X">
+  <h1>Zona <span class="marca">Payback 3</span></h1>
+  <p>Publicado por CRONOPIO X.</p>
+  <div class="panel">
+    <h2 style="margin-top:0">🎯 Completa las misiones</h2>
+    <a class="btn paso" href="https://www.youtube.com/@CronopioX" target="_blank" rel="noopener">1 · Suscríbete en YouTube</a>
+    <a class="btn paso" href="https://youtu.be/D5Hf07FWvzk" target="_blank" rel="noopener">2 · Me gusta al video</a>
+    <p id="estado" aria-live="polite">0/2 misiones visitadas</p>
+    <div class="barra"><div id="relleno"></div></div>
+  </div>
+  <input class="clave" id="clave" placeholder="Escribe la clave" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Clave de descarga" hidden>
+  <button class="btn final bloqueado" type="button">🔒 Completa las 2 misiones</button>
+  <p class="nota" id="aviso" aria-live="polite">Necesitas completar las misiones y tener la clave. El ZIP pide la misma clave al abrirlo.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

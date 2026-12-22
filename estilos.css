@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#f6f1f1;font:500 17px/1.55 "Chakra Petch",system-ui,sans-serif;background:radial-gradient(ellipse at top,#4a0b10,#0c0708 60%) fixed #0c0708}
+main{max-width:920px;margin:auto;padding:18px}
+main.zona{max-width:620px}
+h1,h2{font-family:"Russo One",Impact,sans-serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(1.9rem,6vw,3rem);margin:22px 0 8px}
+h2{font-size:1.25rem;margin:34px 0 14px}
+.marca{color:#ff3b3b;text-shadow:0 0 18px #ff3b3b99}
+.centro{text-align:center}
+.barra-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;position:sticky;top:0;padding:10px 0;background:#0c0708ee;z-index:2}
+.barra-nav a{color:#fff;text-decoration:none;padding:6px 14px;border-radius:99px;border:1px solid #ffffff22}
+.barra-nav a:hover{background:#d91f26}
+.banner{display:block;width:100%;border-radius:22px;border:1px solid #ff3b3b66;box-shadow:0 18px 60px #d91f2655}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tarjeta,.panel,details{background:linear-gradient(160deg,#241315,#150c0e);border:1px solid #ffffff1c;border-radius:18px;padding:18px}
+.tarjeta h2{margin:0}
+.tarjeta{transition:.2s}
+.tarjeta:hover{transform:translateY(-5px);border-color:#ff3b3b}
+.video{width:100%;aspect-ratio:16/9;border:0;border-radius:18px}
+.btn{display:block;width:100%;margin:12px 0;padding:16px;border:1px solid #ffffff26;border-radius:14px;background:#2a191c;color:#fff;font:700 1.05rem "Chakra Petch",system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:.15s}
+.btn:hover{transform:translateY(-2px);border-color:#ff6b6b}
+.rojo,.final{background:linear-gradient(90deg,#ff3b3b,#b30f17);box-shadow:0 8px 24px #d91f2666}
+.btn.hecho{background:#10472c;border-color:#3dffa0}
+.final.bloqueado{background:#2b2527;box-shadow:none;color:#a99fa1;cursor:not-allowed}
+.clave{width:100%;padding:15px;border-radius:14px;border:2px solid #ff3b3b;background:#0c0708;color:#fff;font:700 1.05rem monospace;text-align:center}
+.barra{height:14px;background:#ffffff14;border-radius:99px;overflow:hidden}
+.barra div{height:100%;width:0;background:#3dffa0;transition:width .5s}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+details{margin:10px 0}
+summary{cursor:pointer}
+.nota,footer{color:#b9adaf;text-align:center;font-size:.9rem}
+[hidden]{display:none!important}
+.lectura{position:fixed;top:0;left:0;height:4px;background:#ff3b3b;z-index:9}
+.mini{font:700 .9rem "Chakra Petch",system-ui,sans-serif;padding:10px 14px;margin:5px;border-radius:10px;border:1px solid #ffffff33;background:#2a191c;color:#fff;cursor:pointer}
+.arriba{position:fixed;right:10px;bottom:10px;z-index:8}
+.herramientas{max-width:620px;margin:20px auto 70px}
+.red{position:fixed;left:10px;bottom:10px;background:#b30f17;padding:8px 12px;border-radius:10px}
+html.grande{font-size:120%}
+html.grande body{font-size:1.2rem}
+html.claro body{background:#f4f4f6;color:#17191d}
+html.claro :is(.tarjeta,.panel,details){background:#fff;border-color:#0002}
+html.claro :is(.nota,footer){color:#555}
+.miniatura{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+textarea.clave{min-height:90px}
+.panel{margin:12px 0}
